@@ -54,7 +54,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 95.8560710186758;
+        stroke-dashoffset: 88.76987550884961;
       }
     }
   
@@ -133,7 +133,7 @@
         x="150" 
         y="12.5" 
         data-testid="stars"
-      >7</text>
+      >15</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -148,7 +148,7 @@
         x="150" 
         y="12.5" 
         data-testid="commits"
-      >3.8k</text>
+      >4.6k</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -163,7 +163,7 @@
         x="150" 
         y="12.5" 
         data-testid="prs"
-      >416</text>
+      >691</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -178,7 +178,7 @@
         x="150" 
         y="12.5" 
         data-testid="issues"
-      >198</text>
+      >393</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -193,7 +193,7 @@
         x="150" 
         y="12.5" 
         data-testid="contribs"
-      >4</text>
+      >6</text>
     </g>
   </g>
     </svg> 
